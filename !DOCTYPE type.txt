@@ -1,0 +1,27 @@
+!DOCTYPE type>
+<htmi lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device=width,initial-scale=1.0">
+    <title>portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <strong> heloo from strong tag</strong>
+    <h1>yasmeen</h1>
+    <h2>yasmeen</h2>
+    <h3>yasmeen</h3>
+    <h1>yasmeen</h1>
+    <h1>yasmeen</h1>
+    <div id="beginning">
+        <h1> I am from div tag</h1>
+    </div><br>
+    <div id="second">
+        <h1> I am from division</h1>
+    </div><br>
+    <div>
+        <h1> I am third division</h1>
+    </div>
+</body>
+</html>
+
